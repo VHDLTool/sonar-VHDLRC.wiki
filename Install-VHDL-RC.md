@@ -24,4 +24,4 @@ Options:
  -v,--version          Display version information
  -X,--debug            Produce execution debug output
 ```
-You are set for [your first analysis](wiki/Use-VHDL-RC) ! 
+You are set for [your first analysis](wiki/Use-VHDL-RC) 
