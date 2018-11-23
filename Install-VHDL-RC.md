@@ -6,7 +6,7 @@ SonarQube 6.7 or +
 Download `sonar-vhdlrc-plugin.jar.zip`  
 Download `rc-scanner`
 
-Put the downloaded jar in $SONARQUBE_HOME/extensions/plugins, removing any previous versions of the same plugins.  
+Put the downloaded jar in `$SONARQUBE_HOME/extensions/plugins`, removing any previous versions of the same plugins.  
 1. Expand the downloaded rc-scanner into the directory of your choice except `Programmes x86` or `Programmes Files`. We'll refer to it as <install_directory> in the next steps.
 2. Update the global settings to point to your SonarQube server by editing <install_directory>/conf/sonar-scanner.properties:
 ```properties
