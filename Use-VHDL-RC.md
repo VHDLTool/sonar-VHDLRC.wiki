@@ -17,10 +17,12 @@ sonar.sources=.
 # Comma-separated Top entities, format : Library.Entity(architecture)
 sonar.vhdl.topEntities=work.top(rtl)
 ```
-[_More info on analysis parameters_](https://docs.sonarqube.org/7.4/analysis/analysis-parameters/)  
+[_More info on analysis parameters_](https://docs.sonarqube.org/display/SONARQUBE67/Analysis+Parameters)  
 Library and architecture of top entities are optional (e.g. top, work.MY_top)  
 Run the following command from the project base directory to launch the analysis:
+```console
 rc-scanner
-
+```
+Learn how [manage your projects with SonarQube](https://docs.sonarqube.org/display/SONARQUBE67/Documentation)
 
 
