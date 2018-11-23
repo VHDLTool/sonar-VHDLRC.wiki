@@ -6,6 +6,22 @@ SonarQube 6.7 or +
 Download `sonar-vhdlrc-plugin.jar.zip`  
 Download `rc-scanner`
 
-unzip sonar-vhdlrc-plugin.jar and copy it in `Sonarqube folder -> extentions -> plugin`  
-unzip rc-scanner anywhere but not in `Programmes x86` or `Programmes Files`  
-_Eg C:/tools/_
+Put the downloaded jar in $SONARQUBE_HOME/extensions/plugins, removing any previous versions of the same plugins.  
+1. Expand the downloaded rc-scanner into the directory of your choice except `Programmes x86` or `Programmes Files`. We'll refer to it as <install_directory> in the next steps.
+2. Update the global settings to point to your SonarQube server by editing <install_directory>/conf/sonar-scanner.properties:
+```properties
+#----- Default SonarQube server
+#sonar.host.url=http://localhost:9000
+```
+3. Add the <install_directory>/bin directory to your path.
+4. You can verify your installation by opening a new shell and executing the command sonar-scanner -h (on Windows platform the command is sonar-scanner.bat -h) . You should get output like this:
+```console
+usage: sonar-scanner [options]
+  
+Options:
+ -D,--define <arg>     Define property
+ -h,--help             Display help information
+ -v,--version          Display version information
+ -X,--debug            Produce execution debug output
+```
+You are set for [your first analysis](wiki/Use-VHDL-RC) ! 
