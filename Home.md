@@ -1,6 +1,6 @@
 Welcome to the VHDL-RC wiki!
 
-* [Install](wiki/Install VHDL RC) Vhdl-rc
+* [Install](wiki/Install-VHDL-RC) Vhdl-rc
 * Use Vhdl-rc
 
 Advanced:
