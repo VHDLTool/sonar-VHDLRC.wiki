@@ -1,10 +1,10 @@
 Welcome to the VHDL-RC wiki!
 
-* [Install](wiki/Install-VHDL-RC) Vhdl-rc
-* Use Vhdl-rc
+* [Install](wiki/Install-VHDL-RC)
+* Use
 
 Advanced:
-* Build Vhdl-rc with a custom handbook
-* Develop Vhdl-rc
+* Build with a custom handbook
+* Develop
 
 _It describes for both Windows and Linux environment_
