@@ -5,7 +5,7 @@ SonarQube 6.7 &nbsp; [_-> I don't have SonarQube 6.7_](https://www.sonarqube.org
 
 [From the latest release](/releases/latest),  
 Download `sonar-vhdlrc-plugin.jar.zip`  
-Download `rc-scanner`
+Download `rc-scanner.zip`
 
 Put the downloaded jar in `$SONARQUBE_HOME/extensions/plugins`, removing any previous versions of the same plugins.  
 
