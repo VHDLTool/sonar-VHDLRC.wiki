@@ -18,7 +18,11 @@ Put the downloaded jar in `$SONARQUBE_HOME/extensions/plugins`, removing any pre
 #sonar.host.url=http://localhost:9000
 ```
 3. Add the <install_directory>/bin directory to your path.
-4. You can verify your installation by opening a new shell and executing the command ```console sonar-scanner -h``` (on Windows platform the command is sonar-scanner.bat -h) . You should get output like this:
+4. You can verify your installation by opening a new shell and executing the command 
+```console 
+sonar-scanner -h
+``` 
+(on Windows platform the command is sonar-scanner.bat -h) . You should get output like this:
 ```console
 usage: sonar-scanner [options]
   
