@@ -23,6 +23,7 @@ Run the following command from the project base directory to launch the analysis
 ```console
 rc-scanner
 ```
+You should get an [`EXECUTION SUCCESS`](https://docs.sonarqube.org/7.4/analysis/background-tasks/)  
 Now learn how to [manage your projects with SonarQube](https://docs.sonarqube.org/display/SONARQUBE67/Documentation)
 
 
