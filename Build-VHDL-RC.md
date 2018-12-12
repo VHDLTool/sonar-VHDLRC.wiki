@@ -15,4 +15,4 @@ In `$VHDL_RC_HOME/sonar-vhdlrc-plugin/src/main/resources/configuration` put your
 * In `/hb_vhdlrc` :  
 Replace existing files with the content of your handbook  
 **The handbook xml ruleset must be named `handbook.xml`**    
-///IMAGE TO PUT///
+
