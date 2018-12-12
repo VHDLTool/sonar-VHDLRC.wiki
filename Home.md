@@ -1,5 +1,5 @@
 Welcome to the VHDL-RC wiki!
-* Demo 3 clics?
+* Try it in 3 clics
 * [Install](wiki/Install-VHDL-RC)
 * [Use](wiki/Use-VHDL-RC)
 
