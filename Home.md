@@ -4,6 +4,7 @@ Welcome to the VHDL-RC wiki!
 * [Use](wiki/Use-VHDL-RC)
 
 Advanced:
+* [Zamiacad details](wiki/Zamiacad)
 * [Build with a custom handbook](wiki/Build-VHDL-RC)
 * [Develop](wiki/Develop-VHDL-RC)
 
