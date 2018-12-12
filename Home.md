@@ -7,4 +7,8 @@ Advanced:
 * [Build with a custom handbook](wiki/Build-VHDL-RC)
 * [Develop](wiki/Develop-VHDL-RC)
 
-_It describes for both Windows and Linux environment_
+_It describes for both Windows and Linux environment_  
+  
+**Required environment**  
+Windows 7/10 64 bit  &nbsp; &nbsp; &nbsp;   Linux Ubuntu 64 bit  
+java 1.8  
