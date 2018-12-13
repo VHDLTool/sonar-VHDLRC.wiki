@@ -1,14 +1,3 @@
-### Required environment 
-Windows 7/10 64 bit  &nbsp; &nbsp; &nbsp;   Linux Ubuntu 64 bit  
-java 1.8  
-SonarQube 6.7 &nbsp; [_-> I don't have SonarQube 6.7_](https://www.sonarqube.org/downloads/)
-
-[From the latest release](/releases/latest),  
-Download `sonar-vhdlrc-plugin.jar.zip`  
-Download `rc-scanner.zip`
-
-Put the downloaded jar in `$SONARQUBE_HOME/extensions/plugins`, removing any previous versions of the same plugins.  
-
 ### Install the scanner  
 [_-> But I already have a sonar-scanner!_](#i-already-have-a-sonar-scanner-on-my-computer)
 1. Expand the downloaded rc-scanner into the directory of your choice except `Programmes x86` or `Programmes Files`. We'll refer to it as `<install_directory>` in the next steps.
@@ -17,7 +6,7 @@ Put the downloaded jar in `$SONARQUBE_HOME/extensions/plugins`, removing any pre
 #----- Default SonarQube server
 #sonar.host.url=http://localhost:9000
 ```
-3. Add the <install_directory>/bin directory to your path.
+3. Add the `<install_directory>/bin` directory to your path.
 4. You can verify your installation by opening a new shell and executing the command 
 ```console 
 sonar-scanner -h
