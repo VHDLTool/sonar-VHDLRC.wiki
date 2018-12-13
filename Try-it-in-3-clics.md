@@ -18,5 +18,8 @@ Linux
 ```bash  
 /ect/rc-scanner-x.x-linux/bin/rc-scanner
 ```    
-You can check the project at [http://localhost:9000](http://localhost:9000)
+You can check the project at [http://localhost:9000](http://localhost:9000)  
+LOGIN : `admin`   
+PW : `admin`  
+
 
