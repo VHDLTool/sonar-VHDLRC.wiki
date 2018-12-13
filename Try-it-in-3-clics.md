@@ -2,14 +2,19 @@
 Windows 7/10 64 bit  &nbsp; &nbsp; &nbsp;   Linux Ubuntu 64 bit  
 java 1.8  
   
-**1**- [From the latest release]()  
-Download `SonarQube-with-demo.zip`  
-Donwload `rc-scanner-x.x-[OS].zip`  
-let's say in `C:\` or `/etc/`  
+**1**- [From the latest release]()     
+_let's say in `C:\` or `/etc/`_ 
+  
+Download `sonar-vhdlrc-plugin.jar.zip`  
+Download `rc-scanner-x.x-[OS].zip`  
+Download [sonarqube-6.7.x](https://www.sonarqube.org/downloads/)  
+Download `demon_project.zip`  
+
+Put the downloaded jar in `sonarqube-6.7.x/etensions/plugins`, removing any previous versions of the same plugins. 
      
 **2**- [Launch the server](https://docs.sonarqube.org/7.4/setup/get-started-2-minutes/)  
   
-**3**- Open a terminal in `sonarqube-x.x/demo_project/` and launch  
+**3**- Open a terminal in `demo_project/` and launch  
 Windows  
 ```batch  
 C:\rc-scanner-x.x-windows\rc-scanner\bin\rc-scanner.bat
@@ -22,4 +27,4 @@ You can check the project at [http://localhost:9000](http://localhost:9000)
 LOGIN : `admin`   
 PW : `admin`  
 
-
+You can then [install the scanner properly](wiki/Install-the-Scanner) to scan your own projects
