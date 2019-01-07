@@ -8,7 +8,7 @@ _let's say in `C:\` or `/etc/`_
 Download `sonar-vhdlrc-plugin.jar.zip`  
 Download `rc-scanner-x.x-[OS].zip`  
 Download [sonarqube-6.7.x](https://www.sonarqube.org/downloads/)  
-Download `demon_project.zip`  
+Download `plasma_demo.zip`  
 
 Put the downloaded jar in `sonarqube-6.7.x/etensions/plugins`, removing any previous versions of the same plugins. 
      
