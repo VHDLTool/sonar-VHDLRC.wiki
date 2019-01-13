@@ -15,4 +15,4 @@ Windows 7/10 64 bit  &nbsp; &nbsp; &nbsp;   Linux Ubuntu 64 bit
 java 1.8  
 
 ![](https://user-images.githubusercontent.com/28067697/51088421-afc89180-175f-11e9-8d0e-3a6a5b6ae2a0.png)  
-VHDL-RC Dashboard on SnarQube. VHDL-RC is under a strict technical debt and quality management!
+_VHDL-RC Dashboard on SnarQube. VHDL-RC is under a strict technical debt and quality management!_
