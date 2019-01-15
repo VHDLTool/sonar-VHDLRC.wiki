@@ -12,7 +12,7 @@ Zamiacad is launch through a shell script that you can edit located at:
 Windows  
 `rc-scanner/rc/App/eclipse/eclipsec.bat `  
 Linux  
-`rc-scanner/rc/App/eclipse/eclipsec.bat ` 
+`rc-scanner/rc/App/eclipse/eclipserc.sh ` 
 
 To get the output of Zamiacad execution, run rc-scanner with `-X` for debugging 
 
