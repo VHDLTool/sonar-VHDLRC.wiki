@@ -1,6 +1,6 @@
 Welcome to the VHDL-RC wiki!
 * [Get started in 3 clics](wiki/Try-it-in-3-clics)
-* [Install the Scanner](wiki/Install-VHDL-RC)
+* [Install the Scanner](wiki/Install-The-Scanner)
 * [Use](wiki/Use-VHDL-RC)
 
 Advanced:
