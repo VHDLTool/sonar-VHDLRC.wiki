@@ -22,7 +22,9 @@ C:\rc-scanner-x.x-windows\rc-scanner\bin\rc-scanner.bat
 Linux
 ```bash  
 /ect/rc-scanner-x.x-linux/bin/rc-scanner
-```    
+```  
+:warning:  _The analysis uses eclipse to run, so make sure no other eclipse process is running_   
+  
 You can check the project at [http://localhost:9000](http://localhost:9000)  
 LOGIN : `admin`   
 PW : `admin`  
