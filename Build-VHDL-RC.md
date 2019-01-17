@@ -26,4 +26,4 @@ mvn clean package install
 **sonar-vhdlrc-plugin-1.X-SNAPSHOT.jar** _(Not the -source.jar!)_   
 * Put it in `sonarqube-6.7.x/etensions/plugins`, removing any previous versions of the same plugins.  
 
-Want to automatize this step ? -> check the [develop page](Wiki/Develop-VHDL-RC)
+Want to automatize this step ? -> check the [develop page](Develop-VHDL-RC)
