@@ -18,7 +18,8 @@ sonar.sources=.
 sonar.vhdl.topEntities=work.top(rtl)
 ```
 [_More info on analysis parameters_](https://docs.sonarqube.org/display/SONARQUBE67/Analysis+Parameters)  
-Library and architecture of top entities are optional _(e.g. top, work.MY_top)_  
+Library and architecture of top entities are optional _(e.g. top, work.MY_top)_ but a  top entity name has to be selected otherwise rule reported won't be correct.
+
 Run the following command from the project base directory to launch the analysis:
 ```console
 rc-scanner
