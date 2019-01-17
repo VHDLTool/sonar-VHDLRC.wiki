@@ -1,7 +1,7 @@
 ### The Zamiacad vhdl rule checker 
 The VHDL-RC plugin uses a eclipse instance located in  
 `rc-scanner/rc/App/eclipse/`  
-configured with the [Zamiacad](https://github.com/VHDLTool/Zamiacad-Rulechecker/Release) plugin.  
+configured with the [Zamiacad](https://github.com/VHDLTool/Zamiacad-Rulechecker/releases) plugin.  
   
 A workspace is located in  
 `rc-scanner/Data/workspace`  
