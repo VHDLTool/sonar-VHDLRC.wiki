@@ -13,7 +13,7 @@ Put the downloaded jar in `sonarqube-6.7.x/etensions/plugins`, removing any prev
      
 **2**- [Launch the Sonarqube server](https://docs.sonarqube.org/7.4/setup/get-started-2-minutes/)  
   
-**3**- Unzip plasma_demo project, open a terminal in the folder`plasma_demo/` and launch  
+**3**- Unzip the plasma_demo VHDL project, open a terminal in the folder`plasma_demo/` and launch  
 Windows  
 ```batch  
 <PATH_TO_rc-scanner-x.x-windows>\rc-scanner\bin\rc-scanner.bat
