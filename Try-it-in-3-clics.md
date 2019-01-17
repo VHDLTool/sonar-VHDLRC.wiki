@@ -28,4 +28,4 @@ You can check the project at [http://localhost:9000](http://localhost:9000)
 LOGIN : `admin`   
 PW : `admin`  
 
-You can then [install the scanner properly](wiki/Install-the-Scanner) to scan your own projects
+You can then [install the scanner properly](Install-the-Scanner) to scan your own projects
