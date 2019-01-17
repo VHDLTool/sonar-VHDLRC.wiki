@@ -5,10 +5,10 @@ java 1.8
 **1**- [From the latest release]()     
 _let's say in `C:\` or `/etc/`_ 
   
-Download `sonar-vhdlrc-plugin.jar.zip`  
-Download `rc-scanner-x.x-[OS].zip`  
+Download [sonar-vhdlrc-plugin.jar.zip](https://github.com/Linty-Services/VHDL-RC/releases)   
+Download [rc-scanner-x.x-[OS].zip](https://github.com/Linty-Services/VHDL-RC/releases)   
 Download [sonarqube-6.7.x](https://www.sonarqube.org/downloads/)  
-Download `plasma_demo.zip`  
+Download [plasma_demo.zip](https://github.com/Linty-Services/VHDL-RC/releases)  
 
 Put the downloaded jar in `sonarqube-6.7.x/etensions/plugins`, removing any previous versions of the same plugins. 
      
