@@ -1,7 +1,6 @@
 ### Build environment  
 java 1.8  
 [maven](https://maven.apache.org)   
-eclipse ????
 
 ### Donwload the source code
 ```console
