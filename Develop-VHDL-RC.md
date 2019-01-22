@@ -1,5 +1,3 @@
-### Development environment
-
 ### Server, scanner, project - How it works?
 When you start the server **\#ServerSide**
 The built in handbook in the .jar plugin is parsed and SonarQube rules are uploaded to the database of the server through the [API](http://javadocs.sonarsource.org/6.7/apidocs/index.html?overview-summary.html).  
