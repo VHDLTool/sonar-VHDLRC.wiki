@@ -40,6 +40,43 @@ call %~dp0eclipsec.exe -clean -nosplash -application org.zamia.plugin.Check %*
 
 Victory! you made it. 🏅 
 
+# Build rc-scanner-linux
+## 1-The rc-scanner
+<img src="https://user-images.githubusercontent.com/28067697/51556670-227def00-1e7b-11e9-93a9-057b41e66d3a.png" width="100">  
+   
+Create a bash file in the bin folder next to sonar-scanner, name it rc-scanner:   
+> rc-scanner 
+```bash  
+#!/bin/bash
+DIR="$(cd "$(dirname "$0")" && pwd)"
+$DIR/sonar-scanner -Dsonar.vhdlrc.scanner.home=$DIR/.. "$@" 
+```
+  
+## 2-Assemble eclipse  
+Download Eclipse Oxygen.  
+Create an `App `and a `Data `directory in an `rc` directory :  
+  
+<img src="https://user-images.githubusercontent.com/28067697/51556929-cff10280-1e7b-11e9-9f07-c189d2a4a5ad.png" width="150">  
+  
+Put the Eclipse Oxygen content in `rc/App/eclipse/`. (You should have eclispe runnable and eclipse.ini in `rc/App/eclipse/`)  
+
+## 3-Install the ZamiaCad plugin
+Launch the Exlipse.exe located in `rc\App\eclipse` and set the default workspace at `..\..\Data\workspace`.  
+⚠️ Do not launch the EclipsePortable.exe  
+Install the ZamiaCad plugin following [this procedure](https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/Installation).  
+
+## [4-Configure the project in the workspace](wiki/Configure-the-Zamia-workspace)
+
+## 5-The eclipse_rc
+Create a bash file eclipse_rc that calls eclipse :  
+> rc/App/eclipse/eclipsec.bat
+```bash
+#!/bin/bash
+DIR="$(cd "$(dirname "$0")" && pwd)"
+$DIR/eclipse -clean -nosplash -application org.zamia.plugin.Check "$@"
+```  
+
+  
 
 
 
