@@ -28,7 +28,7 @@ Launch the Exlipse.exe located in `rc\App\eclipse` and set the default workspace
 ⚠️ Do not launch the EclipsePortable.exe  
 Install the ZamiaCad plugin following [this procedure](https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/Installation).
 
-## [4-Configure the project in the workspace](Wiki/Configure-the-Zamia-workspace)  
+## [4-Configure the project in the workspace](wiki/Configure-the-Zamia-workspace)  
 ## 5-The eclipsec.bat
 Create a batch file eclipsec.bat that calls eclipsec.exe :  
 > rc/App/eclipse/eclipsec.bat
