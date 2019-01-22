@@ -4,9 +4,10 @@ Welcome to the VHDL-RC wiki!
 * [Use](wiki/Use-VHDL-RC)
 
 Advanced:
-* [Zamiacad details](wiki/Zamiacad)
+* [Change Zamiacad cmd line](wiki/Zamiacad)
 * [Build with a custom handbook](wiki/Build-VHDL-RC)
-* [Develop](wiki/Develop-VHDL-RC)
+* [How it works](wiki/Develop-VHDL-RC)  
+* [How rc-scanner is built](wiki/How-rc-scanner-is-built)
 
 _It describes for both Windows and Linux environment_  
   
