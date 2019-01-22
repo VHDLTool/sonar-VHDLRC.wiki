@@ -52,6 +52,7 @@ DIR="$(cd "$(dirname "$0")" && pwd)"
 $DIR/sonar-scanner -Dsonar.vhdlrc.scanner.home=$DIR/.. "$@" 
 ```
   
+  
 ## 2-Assemble eclipse  
 Download Eclipse Oxygen.  
 Create an `App `and a `Data `directory in an `rc` directory :  
@@ -76,7 +77,7 @@ DIR="$(cd "$(dirname "$0")" && pwd)"
 $DIR/eclipse -clean -nosplash -application org.zamia.plugin.Check "$@"
 ```  
 
-  
+Victory! you made it. 🏅 
 
 
 
