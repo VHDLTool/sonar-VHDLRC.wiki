@@ -1,7 +1,9 @@
 The rc-scanner is a modified sonar-scanner.  
 It has been modified to embed an eclipse IDE instance and a workspace in a portable way.  
-It is recommended to read [how the rc-scanner works](wiki/How-it-works) before making one.
-
+It is recommended to read [[how the rc-scanner works | How it works]] before making one.  
+### Build rc-scanner  
+[For Windows](#Build-rc-scanner-windows)  
+[For Linux](#Build-rc-scanner-linux)  
 # Build rc-scanner-windows
 ## 1-The rc-scanner.bat
 <img src="https://user-images.githubusercontent.com/28067697/51551722-58b57180-1e6f-11e9-9d83-8d93ed5d532f.png" width="200">  
@@ -28,7 +30,7 @@ Launch the Exlipse.exe located in `rc\App\eclipse` and set the default workspace
 ⚠️ Do not launch the EclipsePortable.exe  
 Install the ZamiaCad plugin following [this procedure](https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/Installation).
 
-## [4-Configure the project in the workspace](wiki/Configure-the-Zamia-workspace)  
+## [[4-Configure the project in the workspace | Configure the Zamia workspace]]  
 ## 5-The eclipsec.bat
 Create a batch file eclipsec.bat that calls eclipsec.exe :  
 > rc/App/eclipse/eclipsec.bat
@@ -66,7 +68,7 @@ Launch the Exlipse.exe located in `rc\App\eclipse` and set the default workspace
 ⚠️ Do not launch the EclipsePortable.exe  
 Install the ZamiaCad plugin following [this procedure](https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/Installation).  
 
-## [4-Configure the project in the workspace](wiki/Configure-the-Zamia-workspace)
+## [[4-Configure the project in the workspace | Configure the Zamia workspace]] 
 
 ## 5-The eclipse_rc
 Create a bash file eclipse_rc that calls eclipse :  
