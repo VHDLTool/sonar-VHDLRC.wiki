@@ -1,6 +1,8 @@
 The rc-scanner is a modified sonar-scanner.  
 It has been modified to embed an eclipse IDE instance and a workspace in a portable way.  
 It is recommended to read [[how the rc-scanner works | How it works]] before making one.  
+  
+First, download [sonar-scanner](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner) for your system.    
 ### Build rc-scanner  
 [For Windows](#Build-rc-scanner-windows)  
 [For Linux](#Build-rc-scanner-linux)  
@@ -61,7 +63,7 @@ $DIR/sonar-scanner -Dsonar.vhdlrc.scanner.home=$DIR/.. "$@"
   
   
 ## 2-Assemble eclipse  
-Download Eclipse Oxygen.  
+Download Eclipse Oxygen, which is natively portable.  
 Create an `App `and a `Data `directory in an `rc` directory :  
   
 <img src="https://user-images.githubusercontent.com/28067697/51556929-cff10280-1e7b-11e9-9f07-c189d2a4a5ad.png" width="150">  
@@ -69,15 +71,14 @@ Create an `App `and a `Data `directory in an `rc` directory :
 Put the Eclipse Oxygen content in `rc/App/eclipse/`. (You should have eclispe runnable and eclipse.ini in `rc/App/eclipse/`)  
 
 ## 3-Install the ZamiaCad plugin
-Launch the Exlipse.exe located in `rc\App\eclipse` and set the default workspace at `..\..\Data\workspace`.  
-⚠️ Do not launch the EclipsePortable.exe  
+Launch the Exlipse.exe located in `rc\App\eclipse` and set the default workspace at `..\..\Data\workspace`.   
 Install the ZamiaCad plugin following [this procedure](https://github.com/VHDLTool/Zamiacad-Rulechecker/wiki/Installation).  
 
 ## [[4-Configure the project in the workspace | Configure the Zamia workspace]] 
 
 ## 5-The eclipse_rc
 Create a bash file eclipse_rc that calls eclipse :  
-> rc/App/eclipse/eclipsec.bat
+> rc/App/eclipse/eclipse_rc
 ```bash
 #!/bin/bash
 DIR="$(cd "$(dirname "$0")" && pwd)"
