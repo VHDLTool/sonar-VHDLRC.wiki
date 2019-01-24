@@ -19,8 +19,13 @@ Create a batch file in the bin folder next to sonar-scanner.bat, name it rc-scan
 ## 2-Assemble a portable eclipse
 ### Install Portable Eclipse
 Eclipse is not portable natively, you need to assemble a portable instance:  
-Download Portable Eclipse and Portable Java at [SourceForge](https://sourceforge.net/projects/eclipse-neon-portable/)  
-and install it following [this procedure](https://www.youtube.com/watch?v=mpVrj0Bf13Y)  
+Download Portable Eclipse at [SourceForge](https://sourceforge.net/projects/eclipse-neon-portable/)
+and Portable Java:
+* 64 Bit: https://portableapps.com/apps/utilities/java_portable_64
+* 32 Bit: http://portableapps.com/apps/utilities/java_portable   
+
+and install it following [this procedure](https://www.youtube.com/watch?v=mpVrj0Bf13Y).  
+Basically unzip everything and copy portable java into /app/eclipse/java folder
 ### The rc directory
 Create a rc directory and put the content of the portable eclipse in it:   
 <img src="https://user-images.githubusercontent.com/28067697/51553526-5d7c2480-1e73-11e9-8dd2-e267a1da9695.png" width="150">  
