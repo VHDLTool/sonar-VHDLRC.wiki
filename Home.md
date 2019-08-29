@@ -1,7 +1,11 @@
 Welcome to the VHDL-RC wiki!
 * [Get started in 3 clics](wiki/Try-it-in-3-clics)
 * [Install the Scanner](wiki/Install-The-Scanner)
-* [Use](wiki/Use-VHDL-RC)
+* [Use](wiki/Use-VHDL-RC)  
+  
+Analysis  
+* In SonarQube, rule parameters are effective  
+* [Top entity and library configuration](wiki/Configure-Vhdl-Analysis) 
 
 Advanced:
 * [Change Zamiacad cmd line](wiki/Zamiacad)
