@@ -1,6 +1,7 @@
 ### Required environment 
-Windows 7/10 64 bit  &nbsp; &nbsp; &nbsp;   Linux Ubuntu 64 bit  
-java 1.8  
+Windows 7/10 64 bit  &nbsp; &nbsp; &nbsp;   
+Linux Ubuntu 64 bit  
+java 11  
   
 **1**- [From the latest release](https://github.com/Linty-Services/VHDL-RC/releases)     
   
