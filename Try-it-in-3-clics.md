@@ -10,7 +10,7 @@ Download [rc-scanner-x.x-[OS].zip](https://github.com/Linty-Services/VHDL-RC/rel
 Download [sonarqube-7.9.x LTS version](https://www.sonarqube.org/downloads/)  
 Download [plasma_demo.zip](https://github.com/Linty-Services/VHDL-RC/releases)  
 
-Put the downloaded jar in `sonarqube-6.7.x/etensions/plugins`, removing any previous versions of the same plugins. 
+Put the downloaded jar in `sonarqube-7.9.x/etensions/plugins`, removing any previous versions of the same plugins. 
      
 **2**- [Launch the Sonarqube server](https://docs.sonarqube.org/7.4/setup/get-started-2-minutes/)  
   
