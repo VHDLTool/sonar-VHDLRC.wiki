@@ -6,7 +6,7 @@ java 1.8
   
 Download [sonar-vhdlrc-plugin.jar.zip](https://github.com/Linty-Services/VHDL-RC/releases)   
 Download [rc-scanner-x.x-[OS].zip](https://github.com/Linty-Services/VHDL-RC/releases)   
-Download [sonarqube-6.7.x LTS version](https://www.sonarqube.org/downloads/)  
+Download [sonarqube-7.9.x LTS version](https://www.sonarqube.org/downloads/)  
 Download [plasma_demo.zip](https://github.com/Linty-Services/VHDL-RC/releases)  
 
 Put the downloaded jar in `sonarqube-6.7.x/etensions/plugins`, removing any previous versions of the same plugins. 
