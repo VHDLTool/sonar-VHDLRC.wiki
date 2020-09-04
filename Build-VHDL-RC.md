@@ -1,5 +1,11 @@
 ### Build environment  
-java 1.8  
+java 1.8   : You need to install jdk 1.8.   
+If you use eclipse (jdk developper includes maven): 
+* select the pom.xml file 
+* right click and choose Run as maven build...
+* in jre tab select your JDK   
+see https://www.baeldung.com/maven-eclipse-jdk-configuration for detailled configuration
+
 [maven](https://maven.apache.org)   
 
 ### Donwload the source code
@@ -21,7 +27,9 @@ In a terminal at `VHDL-RC/sonar-vhdlrc-plugin/` launch :
 ```console
 mvn clean package install 
 ```  
-
+In eclipse: 
+* right click on the pom.xml file
+* choose run as maven install
 * Get the generated jar at `/sonar-vhdlrc-plugin/target`:  
 **sonar-vhdlrc-plugin-1.X-SNAPSHOT.jar** _(Not the -source.jar!)_   
 * Put it in `sonarqube-6.7.x/etensions/plugins`, removing any previous versions of the same plugins.  
