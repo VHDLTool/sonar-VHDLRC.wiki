@@ -1,8 +1,6 @@
 Welcome to the VHDL-RC wiki!
 * [Get started in 3 clics](wiki/Try-it-in-3-clics)
 * [Install the Scanner](wiki/Install-The-Scanner)
-* [Install Yosys/GHDL](wiki/Install-Yosys-GHDL)
-* [Install Gcov/GHDL](wiki/Install-Gcov-GHDL)
 * [Run Analysis](wiki/Run-Analysis)  
   
 Analysis  
@@ -10,6 +8,8 @@ Analysis
 * [Top entity and library configuration](wiki/Configure-Vhdl-Analysis) 
 
 Advanced:
+* [Install Yosys/GHDL](wiki/Install-Yosys-GHDL)
+* [Install Gcov/GHDL](wiki/Install-Gcov-GHDL)
 * [Change Zamiacad cmd line](wiki/Zamiacad)
 * [Build with a custom handbook](wiki/Build-VHDL-RC)
 * [How it works](wiki/How-it-works)  
