@@ -2,6 +2,7 @@ Welcome to the VHDL-RC wiki!
 * [Get started in 3 clics](wiki/Try-it-in-3-clics)
 * [Install the Scanner](wiki/Install-The-Scanner)
 * [Install Yosys/GHDL](wiki/Install-Yosys-GHDL)
+* [Install Gcov/GHDL](wiki/Install-Gcov-GHDL)
 * [Run Analysis](wiki/Run-Analysis)  
   
 Analysis  
