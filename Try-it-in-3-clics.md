@@ -4,7 +4,7 @@ Windows 10 WSL 64 bit  &nbsp; &nbsp; &nbsp;   Linux Ubuntu 64 bit  &nbsp; &nbsp;
 **1**- [From the latest release](https://github.com/Linty-Services/VHDL-RC/releases)     
   
 Download [sonar-vhdlrc-plugin.jar](https://github.com/Linty-Services/VHDL-RC/releases)   
-Download [rc-scanner-x.x-[OS].zip](https://github.com/Linty-Services/VHDL-RC/releases)   
+Download [rc-scanner-x.x-[OS]](https://github.com/Linty-Services/VHDL-RC/releases)   
 Download [sonarqube-7.9.x LTS version](https://www.sonarqube.org/downloads/)  
 Download [plasma_demo.zip](https://github.com/Linty-Services/VHDL-RC/releases)  
 
