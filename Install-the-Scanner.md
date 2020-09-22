@@ -33,5 +33,5 @@ sonar-scanner
 for non VHDL projects like java.
 
 ### Advanced usages
-You can then [install the Yosys](Install-the-Scanner) and [install GHDL/Gcov](Install-the-Scanner).
+You can then [install Yosys](Install-Yosys-GHDL) and [install Gcov/GHDL](Install-Gcov-GHDL).
 
