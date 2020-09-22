@@ -31,3 +31,5 @@ and you can still use
 sonar-scanner
 ```
 for non VHDL projects like java.
+
+### Advanced usages
