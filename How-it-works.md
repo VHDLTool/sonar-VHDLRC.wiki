@@ -22,7 +22,7 @@ When you start the server **\#ServerSide**
 In the same way, Yosys implemented rules are activated by default.
 You are able to deactivate or customize these rules as many time as you like directly within the Sonarqube User Interface.
 
-vhdlrc-plugin copy all VHDL source files in the Yosys workspace repository.
+vhdlrc-plugin works in the dedicated "build_dir" project directory to generate all needed binaries files.
 
 Then, based on parameters set in the Adminsitration/VHDL-RC tab (files list and top level entity name), the plugin elaborate the design and perform a synthesis.
 
