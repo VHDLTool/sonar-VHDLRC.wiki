@@ -37,17 +37,12 @@
 `make`\
 `sudo make install`
 
-
-## Vhdlrcsynth prerequisite
-
-`sudo apt-get install xmlstarlet`
-
 # Usage
 
 ## Manual use
 
-Use `vhdlrcsynth.sh [top entity name] [fsm signal names regex] [list of source files]` inside your project's folder to generate xml reports. The list of source files to analyze is an optional parameter, if it is not passed each file with a vhd or vhdl extension will be found recursively in the project's folder and subfolders and analyzed. FSM names regular expression is a POSIX Extended Regular Expression : https://www.boost.org/doc/libs/1_73_0/libs/regex/doc/html/boost_regex/syntax/basic_extended.html . For example :\
-`vhdlrcsynth.sh top "^sm_.*" "top.vhd mealy_4s_badname.vhd"`
+Use `vhdlrcsynth.sh [top entity name] [list of source files]` inside your project's folder to analyze files with ghdl and execute yosys. The list of source files to analyze is an optional parameter, if it is not passed each file with a vhd or vhdl extension will be found recursively in the project's folder and subfolders and analyzed. For example :\
+`vhdlrcsynth.sh top "top.vhd mealy_4s_badname.vhd"`
 
 ## Automatic execution with Sonarqube and vhdlrc plugin
 
