@@ -6,6 +6,7 @@ Welcome to the VHDL-RC wiki!
 Analysis  
 * In SonarQube, rule parameters are effective  
 * [Top entity and library configuration](wiki/Configure-Vhdl-Analysis) 
+* [Yosys ghdl rules algorithm details](wiki/Yosys-ghdl-rules-algorithm-details) 
 
 Advanced:
 * [Install Yosys/GHDL](wiki/Install-Yosys-GHDL)
