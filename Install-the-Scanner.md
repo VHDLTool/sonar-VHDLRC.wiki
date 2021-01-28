@@ -31,3 +31,9 @@ and you can still use
 sonar-scanner
 ```
 for non VHDL projects like java.
+
+### Advanced usages
+You can then [install Yosys](Install-Yosys-GHDL) and [install Gcov/GHDL](Install-Gcov-GHDL).
+
+Yosys framework and GHDL enable advanced rules checking and Gcov GHDL provides code coverage of simulation test bench.
+
