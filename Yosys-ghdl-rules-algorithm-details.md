@@ -17,4 +17,5 @@
 * Parse dump file to get the names of all output signals in the analyzed project.
 * Get the stats of each output and dump them.
 * Parse each stat file to identify the number of cells is null. If not, raise an issue.
-* To raise an issue precisely where the top entity is declared, the cf file (ie work-obj93.cf) generated with ghdl -a is parsed.
+* To raise an issue precisely where the top entity is declared, the cf file (ie work-obj93.cf) generated with ghdl -a is parsed.   
+`Warning: yosys is case sensitive (and seems to be in lowercase) therefore the sonarqube parameter sonar.vhdlrc.topEntities should be in lowercase, otherwise yosys will not find the toplevel entity`
